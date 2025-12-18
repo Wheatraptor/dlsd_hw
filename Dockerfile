@@ -51,3 +51,5 @@ RUN python setup.py build_ext --inplace
 
 # Return to project root
 WORKDIR /app
+
+ENV MUPOTS_DIR="http://gvv.mpi-inf.mpg.de/projects/SingleShotMultiPerson"
