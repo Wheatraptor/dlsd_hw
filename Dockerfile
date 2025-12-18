@@ -33,7 +33,7 @@ RUN python3 -m venv venv
 RUN /bin/bash -c "source venv/bin/activate && pip install --upgrade pip"
 
 # Patch outdated OpenCV dependency
-RUN sed -i 's/opencv==4.0.0.1/opencv-python-headless/g' requirements.txt
+RUN sed -i 's/opencv==4.0.0.1/opencv-python==4.3.0.38/g' requirements.txt
 
 # Install CPU-only PyTorch
 RUN pip install \
